@@ -1,4 +1,12 @@
-# MathJax Option
+<p align="center"><img src="docs/assets/banner.png" alt="MathJax Option: Conao's mathjax options include physics.sty binding" width="880"></p>
+
+<p align="center"><strong>Conao's mathjax options include physics.sty binding</strong></p>
+
+<p align="center"><a href="https://github.com/conao3/mathjax-option.js/stargazers"><img src="https://img.shields.io/github/stars/conao3/mathjax-option.js?style=flat" alt="GitHub stars"></a></p>
+
+<p align="center"><a href="#features">Features</a> | <a href="#usage">Usage</a> | <a href="#license">License</a></p>
+
+<h1>MathJax Option</h1>
 
 A MathJax configuration file providing custom TeX macros inspired by the LaTeX `physics` package. This configuration extends MathJax with convenient shortcuts for commonly used mathematical notation in physics, engineering, and applied mathematics.
 
