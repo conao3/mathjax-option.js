@@ -1,6 +1,6 @@
-<p align="center"><img src="docs/assets/banner.png" alt="MathJax Option: Conao's mathjax options include physics.sty binding" width="880"></p>
+<p align="center"><img src="docs/assets/banner.png" alt="MathJax Option: Custom MathJax macros inspired by the LaTeX physics package" width="880"></p>
 
-<p align="center"><strong>Conao's mathjax options include physics.sty binding</strong></p>
+<p align="center"><strong>Custom MathJax macros inspired by the LaTeX physics package</strong></p>
 
 <p align="center"><a href="https://github.com/conao3/mathjax-option.js/stargazers"><img src="https://img.shields.io/github/stars/conao3/mathjax-option.js?style=flat" alt="GitHub stars"></a></p>
 
