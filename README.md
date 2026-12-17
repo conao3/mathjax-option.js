@@ -101,14 +101,20 @@ Convenient spacing macros for conditions in equations:
 
 ## Usage
 
-Include the configuration file in your HTML:
+This script targets MathJax 2 and calls its browser-global
+`MathJax.Hub.Config` API. To load the configuration as a separate file,
+delay MathJax startup until the file has run:
 
 ```html
-<script type="text/x-mathjax-config" src="MathJaxOption.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.7/MathJax.js?config=TeX-AMS_HTML"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.7/MathJax.js?config=TeX-AMS_HTML&amp;delayStartupUntil=configured"></script>
+<script src="MathJaxOption.js"></script>
+<script>MathJax.Hub.Configured();</script>
 ```
 
-Or inline the configuration before loading MathJax.
+Alternatively, place the contents of `MathJaxOption.js` inside an inline
+`<script type="text/x-mathjax-config">` block before loading MathJax.
+See the [MathJax 2 configuration guide](https://docs.mathjax.org/en/v2.7/configuration.html)
+for details.
 
 ## Configuration Details
 
@@ -119,6 +125,17 @@ This configuration sets:
 - Display math delimiters: `$$...$$`, `\[...\]`
 - TeX extensions: color, AMSmath, AMScd, enclose
 - Automatic equation numbering (AMS style)
+
+## Development
+
+Run the following with Node.js 22 or 24. No npm install or network access is
+needed. The tests load the browser script in an isolated context with a stub
+MathJax 2 global, so they do not test rendering in a browser.
+
+```sh
+node --check MathJaxOption.js
+node --test
+```
 
 ## License
 

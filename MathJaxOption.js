@@ -1,28 +1,27 @@
-/*MathJax.Ajax.config.path        ["Extra"] = "http://conao3.com/mathjax/extensions/legacy";*/
+/* global MathJax */
 
 MathJax.Hub.Config({
-    "HTML-CSS":{
-	    scale:120
+    "HTML-CSS": {
+        scale: 120
     },
-    tex2jax:{
-	    inlineMath:     [['$latex' , '$'], ['\\(' , '\\)']],
-	    inlineMath:     [['$LATEX' , '$'], ['\\(' , '\\)']],
-	    displayMath:    [['$$' , '$$'], ['\[' , '\]']],
-	    processEscapes: true
+    tex2jax: {
+        inlineMath: [['$latex', '$'], ['$LATEX', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']],
+        processEscapes: true
     },
-    TeX:{
+    TeX: {
         extensions: ["color.js", "AMSmath.js", "AMScd.js", "enclose.js"],
         equationNumbers: {autoNumber: "AMS"},
-	    Macros: {
-            /* classies */
+        Macros: {
+            /* Number sets */
             N:                    ['{\\mathbb N}'],
-	        Z:                    ['{\\mathbb Z}'],
-	        Q:                    ['{\\mathbb Q}'],
-	        R:                    ['{\\mathbb R}'],
-	        C:                    ['{\\mathbb C}'],
+            Z:                    ['{\\mathbb Z}'],
+            Q:                    ['{\\mathbb Q}'],
+            R:                    ['{\\mathbb R}'],
+            C:                    ['{\\mathbb C}'],
 
             /* automatic bracing */
-            quantity:             ['{\\left\\{ #1 \\right\\}', 1],
+            quantity:             ['{\\left\\{ #1 \\right\\}}', 1],
             qty:                  ['{\\left( #1 \\right)}', 1],
             pqty:                 ['{\\left( #1 \\right)}', 1],
             bqty:                 ['{\\left[ #1 \\right]}', 1],
@@ -33,6 +32,7 @@ MathJax.Hub.Config({
             abs:                  ['{\\left\\vert #1 \\right\\vert}', 1],
             norm:                 ['{\\left\\Vert #1 \\right\\Vert}', 1],
             evaleted:             ['{\\left. #1 \\vphantom{\\frac{a}{a}} \\right\\vert}', 1],
+            evaluated:            ['{\\left. #1 \\vphantom{\\frac{a}{a}} \\right\\vert}', 1],
             eval:                 ['{\\left. #1 \\vphantom{\\frac{a}{a}} \\right\\vert}', 1],
 
             order:                ['{\\mathcal{O}\\left( #1 \\right)}', 1],
@@ -57,54 +57,54 @@ MathJax.Hub.Config({
             crossproduct:         ['{\\boldsymbol{\\times}}'],
             cross:                ['{\\boldsymbol{\\times}}'],
             cp:                   ['{\\boldsymbol{\\times}}'],
-            
+
             gradient:             ['{\\nabla}'],
-	        grad:                 ['{\\nabla}'],
+            grad:                 ['{\\nabla}'],
             divergence:           ['{\\nabla\\vdot}'],
-	        div:                  ['{\\nabla\\vdot}'],
+            div:                  ['{\\nabla\\vdot}'],
             curl:                 ['{\\nabla\\cross}'],
             rotation:             ['{\\nabla\\cross}'],
-	        rot:                  ['{\\nabla\\cross}'],
+            rot:                  ['{\\nabla\\cross}'],
             laplacian:            ['{\\nabla^2}'],
 
             /* operators */
-            // trigometric
+            // Trigonometric
             sin:                  ['{\\operatorname{sin}^{#1}     \\left( #2 \\right)}', 2, ""],
             cos:                  ['{\\operatorname{cos}^{#1}     \\left( #2 \\right)}', 2, ""],
             tan:                  ['{\\operatorname{tan}^{#1}     \\left( #2 \\right)}', 2, ""],
             csc:                  ['{\\operatorname{csc}^{#1}     \\left( #2 \\right)}', 2, ""],
             sec:                  ['{\\operatorname{sec}^{#1}     \\left( #2 \\right)}', 2, ""],
             cot:                  ['{\\operatorname{cot}^{#1}     \\left( #2 \\right)}', 2, ""],
-                                                    
+
             arcsin:               ['{\\operatorname{arcsin}^{#1}  \\left( #2 \\right)}', 2, ""],
             arccos:               ['{\\operatorname{arccos}^{#1}  \\left( #2 \\right)}', 2, ""],
             arctan:               ['{\\operatorname{arctan}^{#1}  \\left( #2 \\right)}', 2, ""],
             arccsc:               ['{\\operatorname{arccsc}^{#1}  \\left( #2 \\right)}', 2, ""],
             arcsec:               ['{\\operatorname{arcsec}^{#1}  \\left( #2 \\right)}', 2, ""],
             arccot:               ['{\\operatorname{arccot}^{#1}  \\left( #2 \\right)}', 2, ""],
-                                                    
-	        asin:                 ['{\\operatorname{arcsin}^{#1}  \\left( #2 \\right)}', 2, ""],
+
+            asin:                 ['{\\operatorname{arcsin}^{#1}  \\left( #2 \\right)}', 2, ""],
             acos:                 ['{\\operatorname{arccos}^{#1}  \\left( #2 \\right)}', 2, ""],
             atan:                 ['{\\operatorname{arctan}^{#1}  \\left( #2 \\right)}', 2, ""],
             acsc:                 ['{\\operatorname{arccsc}^{#1}  \\left( #2 \\right)}', 2, ""],
             asec:                 ['{\\operatorname{arcsec}^{#1}  \\left( #2 \\right)}', 2, ""],
-            acot:                 ['{\\operatorname{arccot}^{#1}  \\left( #2 \\right)}', 2, ""],            
-                                                    
-            // hypar bolic                          
+            acot:                 ['{\\operatorname{arccot}^{#1}  \\left( #2 \\right)}', 2, ""],
+
+            // Hyperbolic
             sinh:                 ['{\\operatorname{sinh}^{#1}    \\left( #2 \\right)}', 2, ""],
             cosh:                 ['{\\operatorname{cosh}^{#1}    \\left( #2 \\right)}', 2, ""],
             tanh:                 ['{\\operatorname{tanh}^{#1}    \\left( #2 \\right)}', 2, ""],
             csch:                 ['{\\operatorname{csch}^{#1}    \\left( #2 \\right)}', 2, ""],
             sech:                 ['{\\operatorname{sech}^{#1}    \\left( #2 \\right)}', 2, ""],
             coth:                 ['{\\operatorname{coth}^{#1}    \\left( #2 \\right)}', 2, ""],
-                                                    
+
             arcsinh:              ['{\\operatorname{arcsinh}^{#1} \\left( #2 \\right)}', 2, ""],
             arccosh:              ['{\\operatorname{arccosh}^{#1} \\left( #2 \\right)}', 2, ""],
             arctanh:              ['{\\operatorname{arctanh}^{#1} \\left( #2 \\right)}', 2, ""],
             arccsch:              ['{\\operatorname{arccsch}^{#1} \\left( #2 \\right)}', 2, ""],
             arcsech:              ['{\\operatorname{arcsech}^{#1} \\left( #2 \\right)}', 2, ""],
             arccoth:              ['{\\operatorname{arccoth}^{#1} \\left( #2 \\right)}', 2, ""],
-                                                    
+
             asinh:                ['{\\operatorname{arcsinh}^{#1} \\left( #2 \\right)}', 2, ""],
             acosh:                ['{\\operatorname{arccosh}^{#1} \\left( #2 \\right)}', 2, ""],
             atanh:                ['{\\operatorname{arctanh}^{#1} \\left( #2 \\right)}', 2, ""],
@@ -144,7 +144,7 @@ MathJax.Hub.Config({
             qelse:                ['{\\quad\\text{else}      \\quad}'],
             qotherwise:           ['{\\quad\\text{otherwise} \\quad}'],
             qunless:              ['{\\quad\\text{unless}    \\quad}'],
-            qgiven:               ['{\\quad\\text{qiven}     \\quad}'],
+            qgiven:               ['{\\quad\\text{given}     \\quad}'],
             qusing:               ['{\\quad\\text{using}     \\quad}'],
             qassume:              ['{\\quad\\text{assume}    \\quad}'],
             qsince:               ['{\\quad\\text{since}     \\quad}'],
@@ -161,12 +161,14 @@ MathJax.Hub.Config({
 
             /* derivatives */
             diferential:          ['{\\ \\mathrm{d}^{ #1 } #2 \\ }', 2, ""],
+            differential:         ['{\\ \\mathrm{d}^{ #1 } #2 \\ }', 2, ""],
             dd:                   ['{\\ \\mathrm{d}^{ #1 } #2 \\ }', 2, ""],
             derivative:           ['{\\frac{\\mathrm{d}^{ #1 }{ #2 }}{\\mathrm{d}{ #3 }^{ #1 }}}', 3, ""],
             dv:                   ['{\\frac{\\mathrm{d}^{ #1 }{ #2 }}{\\mathrm{d}{ #3 }^{ #1 }}}', 3, ""],
             partialderivative:    ['{\\frac{\\partial^{ #1 }{ #2 }}{\\partial{ #3 }^{ #1 }}}', 3, ""],
             pdv:                  ['{\\frac{\\partial^{ #1 }{ #2 }}{\\partial{ #3 }^{ #1 }}}', 3, ""],
             varidation:           ['{\\delta}'],
+            variation:            ['{\\delta}'],
             "var":                ['{\\delta}'],
             functionalderivative: ['{\\frac{\\delta{ #1 }}{\\delta{ #2 }}}', 2],
             fdv:                  ['{\\frac{\\delta{ #1 }}{\\delta{ #2 }}}', 2],
@@ -189,6 +191,7 @@ MathJax.Hub.Config({
 
             /* matrix macros */
             matrixquantiry:       ['{\\begin{pmatrix} #1 \\end{pmatrix}}', 1],
+            matrixquantity:      ['{\\begin{pmatrix} #1 \\end{pmatrix}}', 1],
             mqty:                 ['{\\begin{pmatrix} #1 \\end{pmatrix}}', 1],
         }
     }
